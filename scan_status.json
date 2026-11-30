@@ -1,22 +1,22 @@
 {
   "ok": true,
-  "finished_at": "2026-11-29T23:18:57.610242+00:00",
+  "finished_at": "2026-11-30T04:28:34.508162+00:00",
   "mode": "live",
-  "elapsed_sec": 70.0,
-  "found": 43,
-  "inserted": 0,
-  "new_matches": 0,
-  "new_other": 0,
-  "alerts_sent": 0,
-  "matching_filters": 21,
+  "elapsed_sec": 120.6,
+  "found": 58,
+  "inserted": 15,
+  "new_matches": 2,
+  "new_other": 13,
+  "alerts_sent": 14,
+  "matching_filters": 23,
   "sources": {
-    "רמלה": 14,
+    "רמלה": 17,
     "רמלה-Homeless": 1,
-    "רמלה-Ad": 13,
-    "לוד": 29,
+    "רמלה-Ad": 16,
+    "לוד": 41,
     "לוד-Homeless": 3,
-    "לוד-Ad": 26,
-    "enriched_details": 43,
+    "לוד-Ad": 38,
+    "enriched_details": 58,
     "Facebook Marketplace": 0
   },
   "notes": [
@@ -31,5 +31,5 @@
     "רמלה",
     "לוד"
   ],
-  "db_total": 167
+  "db_total": 182
 }
