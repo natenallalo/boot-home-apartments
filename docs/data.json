@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T10:28:12.477436+00:00",
+  "generated_at": "2026-12-08T00:00:55.186186+00:00",
   "cities": [
     "רמלה",
     "לוד"
@@ -19,8 +19,8 @@
     "private_only": false,
     "favorites_only": false
   },
-  "count": 112,
-  "db_total": 214,
+  "count": 119,
+  "db_total": 221,
   "listings": [
     {
       "id": 21,
@@ -40,7 +40,7 @@
       "is_unit": false,
       "is_garden": true,
       "search_blob": "רמלה המרכז האזרחי;משכנות רמלה המרכז האזרחי;משכנות · שבזי 4 · 3.0 חדרים · דירה · קומת קרקע דירה",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 122,
@@ -80,7 +80,7 @@
       "is_unit": false,
       "is_garden": true,
       "search_blob": "לוד לוד · כרמל 6 · דירה · קומת קרקע דירה",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 148,
@@ -280,12 +280,12 @@
       "is_unit": false,
       "is_garden": false,
       "search_blob": "רמלה המרכז האזרחי;משכנות רמלה המרכז האזרחי;משכנות · רמלה 7 · 1.0 חדרים · דירה דירה",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 177,
       "title": "לוד",
-      "description": "לוד · הנשיא · 1.0 חדרים · דירה",
+      "description": "לוד · הנשיא · 1.0 חדרים",
       "city": "לוד",
       "neighborhood": "הנשיא",
       "price": 1900,
@@ -299,8 +299,8 @@
       "is_favorite": false,
       "is_unit": false,
       "is_garden": false,
-      "search_blob": "לוד לוד · הנשיא · 1.0 חדרים · דירה דירה",
-      "updated_at": "2026-12-07 10:28:09"
+      "search_blob": "לוד לוד · הנשיא · 1.0 חדרים דירה",
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 126,
@@ -320,7 +320,7 @@
       "is_unit": true,
       "is_garden": false,
       "search_blob": "לוד רסקו לוד רסקו · אינשטין 15 · 2.0 חדרים יחידת דיור",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 149,
@@ -343,6 +343,26 @@
       "updated_at": "2026-11-15 18:44:13"
     },
     {
+      "id": 221,
+      "title": "לוד",
+      "description": "לוד · ארבע עונות · 1.0 חדרים · דירה · קומה 5",
+      "city": "לוד",
+      "neighborhood": "ארבע עונות",
+      "price": 2200,
+      "rooms": 1.0,
+      "floor": 5,
+      "property_type": "דירה",
+      "source": "Ad.co.il",
+      "url": "https://www.ad.co.il/ad/16288289",
+      "summary": "לוד בלוד.",
+      "is_realtor": false,
+      "is_favorite": false,
+      "is_unit": false,
+      "is_garden": false,
+      "search_blob": "לוד לוד · ארבע עונות · 1.0 חדרים · דירה · קומה 5 דירה",
+      "updated_at": "2026-12-08 00:00:52"
+    },
+    {
       "id": 132,
       "title": "לוד גני אביב",
       "description": "לוד גני אביב · חללי אגוז 14 · 2.0 חדרים",
@@ -360,7 +380,7 @@
       "is_unit": false,
       "is_garden": false,
       "search_blob": "לוד גני אביב לוד גני אביב · חללי אגוז 14 · 2.0 חדרים דירה",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 124,
@@ -385,7 +405,7 @@
     {
       "id": 117,
       "title": "לוד נווה זית",
-      "description": "לוד נווה זית · 1.5 חדרים",
+      "description": "לוד נווה זית · שדרות הרב עובדיה יוסף · 1.5 חדרים",
       "city": "לוד",
       "neighborhood": "נווה זית",
       "price": 2450,
@@ -399,8 +419,8 @@
       "is_favorite": false,
       "is_unit": false,
       "is_garden": false,
-      "search_blob": "לוד נווה זית לוד נווה זית · 1.5 חדרים דירה",
-      "updated_at": "2026-12-07 10:28:09"
+      "search_blob": "לוד נווה זית לוד נווה זית · שדרות הרב עובדיה יוסף · 1.5 חדרים דירה",
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 207,
@@ -420,12 +440,12 @@
       "is_unit": true,
       "is_garden": false,
       "search_blob": "יחידת דיור · לוד לוד · אברהם מזרחי · 2.0 חדרים · יחידת דיור · קומה 4 יחידת דיור",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 118,
       "title": "לוד נווה זית",
-      "description": "לוד נווה זית · 2.0 חדרים",
+      "description": "לוד נווה זית · אינשטין 15 · 2.0 חדרים",
       "city": "לוד",
       "neighborhood": "נווה זית",
       "price": 2500,
@@ -439,8 +459,8 @@
       "is_favorite": false,
       "is_unit": true,
       "is_garden": false,
-      "search_blob": "לוד נווה זית לוד נווה זית · 2.0 חדרים יחידת דיור",
-      "updated_at": "2026-12-07 10:28:09"
+      "search_blob": "לוד נווה זית לוד נווה זית · אינשטין 15 · 2.0 חדרים יחידת דיור",
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 179,
@@ -460,7 +480,7 @@
       "is_unit": false,
       "is_garden": false,
       "search_blob": "לוד לוד · יער אודם · 5.0 חדרים דירה",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 123,
@@ -500,7 +520,7 @@
       "is_unit": true,
       "is_garden": false,
       "search_blob": "יחידת דיור · לוד לוד · אלפעל 10 · 1.5 חדרים · יחידת דיור · קומה 4 יחידת דיור",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 158,
@@ -520,7 +540,7 @@
       "is_unit": false,
       "is_garden": false,
       "search_blob": "לוד לוד · שדרות שלמה המלך · 2.0 חדרים · דירה · קומה 2 דירה",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 28,
@@ -540,7 +560,7 @@
       "is_unit": false,
       "is_garden": false,
       "search_blob": "רמלה רמלה · שבזי 10 · 2.0 חדרים · דירה דירה",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 25,
@@ -560,7 +580,7 @@
       "is_unit": false,
       "is_garden": false,
       "search_blob": "רמלה נווה מאיר;בן גוריון;נווה יהונתן;יפה נוף רמלה נווה מאיר;בן גוריון;נווה יהונתן;יפה נוף · דוד אלעזר 6 · 2.0 חדרים · דירה · קומה 3 דירה",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 209,
@@ -580,7 +600,7 @@
       "is_unit": true,
       "is_garden": false,
       "search_blob": "יחידת דיור · לוד לוד · אדמונית 17 · 1.0 חדרים · יחידת דיור יחידת דיור",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 170,
@@ -600,7 +620,7 @@
       "is_unit": true,
       "is_garden": false,
       "search_blob": "יחידת דיור · רמלה רמלה · סטרומה 3 · 2.0 חדרים · יחידת דיור · קומה 6 יחידת דיור",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 22,
@@ -620,7 +640,7 @@
       "is_unit": true,
       "is_garden": false,
       "search_blob": "יחידת דיור · רמלה קריית מנחם בגין רמלה קריית מנחם בגין · חיים בן עטר 2 · 2.0 חדרים · יחידת דיור יחידת דיור",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 197,
@@ -640,7 +660,7 @@
       "is_unit": true,
       "is_garden": false,
       "search_blob": "לוד לוד · רבקה אמנו 21 · 1.0 חדרים יחידת דיור",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 151,
@@ -660,7 +680,7 @@
       "is_unit": false,
       "is_garden": false,
       "search_blob": "לוד לוד · אהרון לובלין · 3.0 חדרים · דירה · קומה 3 דירה",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 146,
@@ -720,7 +740,7 @@
       "is_unit": false,
       "is_garden": false,
       "search_blob": "רמלה נווה מאיר;בן גוריון;נווה יהונתן;יפה נוף רמלה נווה מאיר;בן גוריון;נווה יהונתן;יפה נוף · 3.5 חדרים · דירה · קומה 3 דירה",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 141,
@@ -780,7 +800,7 @@
       "is_unit": false,
       "is_garden": false,
       "search_blob": "רמלה רמלה · אברהם הלל 14 · 4.5 חדרים · דירה · קומה 4 דירה",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 121,
@@ -800,7 +820,7 @@
       "is_unit": false,
       "is_garden": false,
       "search_blob": "לוד גני אביב לוד גני אביב · דרך לוד 176 · 3.0 חדרים דירה",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 116,
@@ -840,7 +860,7 @@
       "is_unit": true,
       "is_garden": false,
       "search_blob": "יחידת דיור · לוד לוד · יצחק אבינו · 2.0 חדרים · יחידת דיור יחידת דיור",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 27,
@@ -860,7 +880,7 @@
       "is_unit": false,
       "is_garden": false,
       "search_blob": "רמלה רמלה · בר אילן 46 · 4.5 חדרים · דירה · קומה 3 דירה",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 204,
@@ -880,7 +900,7 @@
       "is_unit": false,
       "is_garden": false,
       "search_blob": "לוד לוד · שדרות שלמה המלך · 3.0 חדרים · דירה · קומה 3 דירה",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 198,
@@ -900,7 +920,7 @@
       "is_unit": false,
       "is_garden": false,
       "search_blob": "לוד לוד · שדרות חטיבת יפתח 2 · 3.0 חדרים דירה",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 184,
@@ -920,7 +940,7 @@
       "is_unit": false,
       "is_garden": false,
       "search_blob": "רמלה רמלה · מסדה · 3.0 חדרים · דירה · קומה 2 דירה",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 159,
@@ -940,7 +960,7 @@
       "is_unit": false,
       "is_garden": false,
       "search_blob": "לוד לוד · חללי אגוז · 3.0 חדרים · דירה · קומה 1 דירה",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 142,
@@ -1000,7 +1020,7 @@
       "is_unit": false,
       "is_garden": false,
       "search_blob": "לוד נוה ירק לוד נוה ירק · הגיא 8 · 4.0 חדרים דירה",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 115,
@@ -1043,6 +1063,26 @@
       "updated_at": "2026-12-07 10:28:09"
     },
     {
+      "id": 219,
+      "title": "לוד",
+      "description": "לוד · חללי אגוז · 3.0 חדרים · דירה · קומה 1",
+      "city": "לוד",
+      "neighborhood": "חללי אגוז",
+      "price": 4200,
+      "rooms": 3.0,
+      "floor": 1,
+      "property_type": "דירה",
+      "source": "Ad.co.il",
+      "url": "https://www.ad.co.il/ad/16287405",
+      "summary": "לוד בלוד.",
+      "is_realtor": false,
+      "is_favorite": false,
+      "is_unit": false,
+      "is_garden": false,
+      "search_blob": "לוד לוד · חללי אגוז · 3.0 חדרים · דירה · קומה 1 דירה",
+      "updated_at": "2026-12-08 00:00:52"
+    },
+    {
       "id": 210,
       "title": "רמלה",
       "description": "רמלה · בורוכוב · 3.0 חדרים · דירה · קומה 2",
@@ -1060,7 +1100,7 @@
       "is_unit": false,
       "is_garden": false,
       "search_blob": "רמלה רמלה · בורוכוב · 3.0 חדרים · דירה · קומה 2 דירה",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 186,
@@ -1080,12 +1120,12 @@
       "is_unit": false,
       "is_garden": false,
       "search_blob": "לוד לוד · שדרות חטיבת יפתח 6 · 3.0 חדרים דירה",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 185,
       "title": "לוד",
-      "description": "לוד · רבי עקיבא 5 · 3.0 חדרים · דירה · קומה 3",
+      "description": "לוד · רבי עקיבא 5 · 3.0 חדרים",
       "city": "לוד",
       "neighborhood": "רבי עקיבא 5",
       "price": 4200,
@@ -1099,13 +1139,13 @@
       "is_favorite": false,
       "is_unit": false,
       "is_garden": false,
-      "search_blob": "לוד לוד · רבי עקיבא 5 · 3.0 חדרים · דירה · קומה 3 דירה",
-      "updated_at": "2026-12-07 10:28:09"
+      "search_blob": "לוד לוד · רבי עקיבא 5 · 3.0 חדרים דירה",
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 175,
       "title": "לוד",
-      "description": "לוד · לוד · 3.0 חדרים · דירה · קומה 1",
+      "description": "לוד · לוד · 3.0 חדרים",
       "city": "לוד",
       "neighborhood": "לוד",
       "price": 4200,
@@ -1119,8 +1159,8 @@
       "is_favorite": false,
       "is_unit": false,
       "is_garden": false,
-      "search_blob": "לוד לוד · לוד · 3.0 חדרים · דירה · קומה 1 דירה",
-      "updated_at": "2026-12-07 10:28:09"
+      "search_blob": "לוד לוד · לוד · 3.0 חדרים דירה",
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 156,
@@ -1140,7 +1180,7 @@
       "is_unit": false,
       "is_garden": false,
       "search_blob": "לוד לוד · תלמים 18 · 3.0 חדרים · דירה · קומה 2 דירה",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 13,
@@ -1180,7 +1220,47 @@
       "is_unit": false,
       "is_garden": false,
       "search_blob": "לוד גני אביב לוד גני אביב · אהרון לובלין 35 · 4.0 חדרים דירה",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
+    },
+    {
+      "id": 220,
+      "title": "לוד",
+      "description": "לוד · פיינשטיין · 3.0 חדרים · דירה · קומה 4",
+      "city": "לוד",
+      "neighborhood": "פיינשטיין",
+      "price": 4500,
+      "rooms": 3.0,
+      "floor": 4,
+      "property_type": "דירה",
+      "source": "Ad.co.il",
+      "url": "https://www.ad.co.il/ad/16287618",
+      "summary": "לוד בלוד.",
+      "is_realtor": false,
+      "is_favorite": false,
+      "is_unit": false,
+      "is_garden": false,
+      "search_blob": "לוד לוד · פיינשטיין · 3.0 חדרים · דירה · קומה 4 דירה",
+      "updated_at": "2026-12-08 00:00:52"
+    },
+    {
+      "id": 217,
+      "title": "דירת גן · רמלה",
+      "description": "רמלה · רמלה · 3.0 חדרים · דירת גן · קומת קרקע",
+      "city": "רמלה",
+      "neighborhood": "רמלה",
+      "price": 4500,
+      "rooms": 3.0,
+      "floor": 0,
+      "property_type": "דירת גן",
+      "source": "Ad.co.il",
+      "url": "https://www.ad.co.il/ad/16287628",
+      "summary": "דירת גן · רמלה ברמלה.",
+      "is_realtor": false,
+      "is_favorite": false,
+      "is_unit": false,
+      "is_garden": true,
+      "search_blob": "דירת גן · רמלה רמלה · רמלה · 3.0 חדרים · דירת גן · קומת קרקע דירת גן",
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 205,
@@ -1200,18 +1280,18 @@
       "is_unit": false,
       "is_garden": false,
       "search_blob": "לוד לוד · שדרות דוד המלך 14 · 4.0 חדרים · דירה · קומה 4 דירה",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 201,
       "title": "לוד",
-      "description": "לוד · שדרות דוד המלך 23 · 3.0 חדרים",
+      "description": "לוד · שדרות דוד המלך 23 · 3.0 חדרים · דירה · קומה 3",
       "city": "לוד",
       "neighborhood": "שדרות דוד המלך 23",
       "price": 4500,
       "rooms": 3.0,
-      "floor": null,
-      "property_type": "",
+      "floor": 3,
+      "property_type": "דירה",
       "source": "Ad.co.il",
       "url": "https://www.ad.co.il/ad/16261651",
       "summary": "לוד בלוד.",
@@ -1219,8 +1299,8 @@
       "is_favorite": false,
       "is_unit": false,
       "is_garden": false,
-      "search_blob": "לוד לוד · שדרות דוד המלך 23 · 3.0 חדרים ",
-      "updated_at": "2026-12-07 10:28:09"
+      "search_blob": "לוד לוד · שדרות דוד המלך 23 · 3.0 חדרים · דירה · קומה 3 דירה",
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 200,
@@ -1240,7 +1320,7 @@
       "is_unit": false,
       "is_garden": false,
       "search_blob": "לוד לוד · אהרון לובלין · 3.0 חדרים דירה",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 164,
@@ -1260,7 +1340,7 @@
       "is_unit": false,
       "is_garden": false,
       "search_blob": "לוד לוד · שדרות דוד המלך · 3.5 חדרים · דירה · קומה 2 דירה",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 153,
@@ -1280,7 +1360,7 @@
       "is_unit": false,
       "is_garden": false,
       "search_blob": "לוד לוד · שדרות שלמה המלך · 3.0 חדרים · דירה · קומה 6 דירה",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 150,
@@ -1300,7 +1380,7 @@
       "is_unit": false,
       "is_garden": false,
       "search_blob": "רמלה רמלה · א.ס. לוי 8 · 2.0 חדרים · דירה · קומה 3 דירה",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 120,
@@ -1320,7 +1400,7 @@
       "is_unit": false,
       "is_garden": false,
       "search_blob": "לוד נווה נוף לוד נווה נוף · גרינבוים 16 · 4.0 חדרים דירה",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 188,
@@ -1360,7 +1440,7 @@
       "is_unit": false,
       "is_garden": false,
       "search_blob": "לוד לוד · ברק · 3.5 חדרים דירה",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 145,
@@ -1400,7 +1480,7 @@
       "is_unit": false,
       "is_garden": false,
       "search_blob": "לוד נווה זית לוד נווה זית · אנילביץ 7 · 4.0 חדרים דירה",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 214,
@@ -1420,7 +1500,27 @@
       "is_unit": false,
       "is_garden": false,
       "search_blob": "לוד לוד · תלמים 23 · 3.0 חדרים ",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
+    },
+    {
+      "id": 215,
+      "title": "רמלה",
+      "description": "רמלה · גאולה כהן 2 · 3.0 חדרים · דירה · קומה 6",
+      "city": "רמלה",
+      "neighborhood": "גאולה כהן 2",
+      "price": 5500,
+      "rooms": 3.0,
+      "floor": 6,
+      "property_type": "דירה",
+      "source": "Ad.co.il",
+      "url": "https://www.ad.co.il/ad/16287615",
+      "summary": "רמלה ברמלה.",
+      "is_realtor": false,
+      "is_favorite": false,
+      "is_unit": false,
+      "is_garden": false,
+      "search_blob": "רמלה רמלה · גאולה כהן 2 · 3.0 חדרים · דירה · קומה 6 דירה",
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 213,
@@ -1440,7 +1540,7 @@
       "is_unit": false,
       "is_garden": false,
       "search_blob": "לוד לוד · שדרות הרב עובדיה יוסף · 4.0 חדרים ",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 155,
@@ -1460,7 +1560,7 @@
       "is_unit": false,
       "is_garden": false,
       "search_blob": "רמלה רמלה · הגדוד העברי 1 · 3.5 חדרים · דירה · קומה 7 דירה",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 136,
@@ -1500,7 +1600,7 @@
       "is_unit": false,
       "is_garden": false,
       "search_blob": "לוד לוד · יערות הכרמל 20 · 4.0 חדרים דירה",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 167,
@@ -1520,7 +1620,27 @@
       "is_unit": false,
       "is_garden": false,
       "search_blob": "לוד לוד · יער עמינדב · 3.0 חדרים · דירה · קומה 3 דירה",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
+    },
+    {
+      "id": 218,
+      "title": "רמלה",
+      "description": "רמלה · גאולה כהן · 3.0 חדרים · דירה · קומה 2",
+      "city": "רמלה",
+      "neighborhood": "גאולה כהן",
+      "price": 6000,
+      "rooms": 3.0,
+      "floor": 2,
+      "property_type": "דירה",
+      "source": "Ad.co.il",
+      "url": "https://www.ad.co.il/ad/16288159",
+      "summary": "רמלה ברמלה.",
+      "is_realtor": false,
+      "is_favorite": false,
+      "is_unit": false,
+      "is_garden": false,
+      "search_blob": "רמלה רמלה · גאולה כהן · 3.0 חדרים · דירה · קומה 2 דירה",
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 173,
@@ -1540,7 +1660,7 @@
       "is_unit": false,
       "is_garden": false,
       "search_blob": "לוד לוד · יערות הכרמל · 3.0 חדרים · דירה · קומה 4 דירה",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 157,
@@ -1560,7 +1680,7 @@
       "is_unit": false,
       "is_garden": false,
       "search_blob": "לוד לוד · אנה פרנק · 5.0 חדרים · דירה · קומה 4 דירה",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 152,
@@ -1580,7 +1700,7 @@
       "is_unit": false,
       "is_garden": true,
       "search_blob": "דירת גן · לוד לוד · תלמים 4 · 3.5 חדרים · דירת גן · קומת קרקע דירת גן",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 125,
@@ -1620,7 +1740,7 @@
       "is_unit": false,
       "is_garden": false,
       "search_blob": "רמלה קריית מנחם בגין רמלה קריית מנחם בגין · דוגית 8 · 5.0 חדרים · דירה · קומה 2 דירה",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 212,
@@ -1640,7 +1760,7 @@
       "is_unit": false,
       "is_garden": false,
       "search_blob": "לוד לוד · שדרות הרב עובדיה יוסף 1 · 5.0 חדרים ",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 180,
@@ -1660,7 +1780,7 @@
       "is_unit": false,
       "is_garden": false,
       "search_blob": "לוד לוד · שדרות הרב עובדיה יוסף · 5.0 חדרים דירה",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 168,
@@ -1680,7 +1800,7 @@
       "is_unit": false,
       "is_garden": false,
       "search_blob": "רמלה רמלה · סשה ארגוב · 4.0 חדרים · דירה · קומה 8 דירה",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 154,
@@ -1700,7 +1820,7 @@
       "is_unit": false,
       "is_garden": false,
       "search_blob": "לוד לוד · יער אודם 5 · 4.0 חדרים · דירה · קומה 4 דירה",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 24,
@@ -1720,7 +1840,7 @@
       "is_unit": false,
       "is_garden": false,
       "search_blob": "רמלה רמלה · יעקב דורי 8 · 5.0 חדרים · דירה · קומה 8 דירה",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 189,
@@ -1740,7 +1860,7 @@
       "is_unit": false,
       "is_garden": false,
       "search_blob": "רמלה רמלה · שושנה דמארי · 4.0 חדרים · דירה · קומה 8 דירה",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 181,
@@ -1760,12 +1880,12 @@
       "is_unit": false,
       "is_garden": false,
       "search_blob": "לוד לוד · יער ביריה · 5.0 חדרים דירה",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 176,
       "title": "לוד",
-      "description": "לוד · יער ברעם · 4.0 חדרים · דירה · קומה 3",
+      "description": "לוד · יער ברעם · 4.0 חדרים",
       "city": "לוד",
       "neighborhood": "יער ברעם",
       "price": 6400,
@@ -1779,8 +1899,8 @@
       "is_favorite": false,
       "is_unit": false,
       "is_garden": false,
-      "search_blob": "לוד לוד · יער ברעם · 4.0 חדרים · דירה · קומה 3 דירה",
-      "updated_at": "2026-12-07 10:28:09"
+      "search_blob": "לוד לוד · יער ברעם · 4.0 חדרים דירה",
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 171,
@@ -1800,7 +1920,7 @@
       "is_unit": false,
       "is_garden": false,
       "search_blob": "לוד לוד · יער ברעם · 4.0 חדרים · דירה · קומה 12 דירה",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 163,
@@ -1820,7 +1940,7 @@
       "is_unit": false,
       "is_garden": false,
       "search_blob": "לוד לוד · יערות הכרמל · 4.0 חדרים · דירה · קומה 17 דירה",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 174,
@@ -1840,7 +1960,7 @@
       "is_unit": false,
       "is_garden": false,
       "search_blob": "לוד לוד · יער אודם · 5.0 חדרים · דירה · קומה 4 דירה",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 172,
@@ -1860,7 +1980,27 @@
       "is_unit": false,
       "is_garden": false,
       "search_blob": "לוד לוד · יער אודם 5 · 5.0 חדרים · דירה · קומה 3 דירה",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
+    },
+    {
+      "id": 216,
+      "title": "רמלה",
+      "description": "רמלה · יעקב דורי · 4.0 חדרים · דירה · קומה 7",
+      "city": "רמלה",
+      "neighborhood": "יעקב דורי",
+      "price": 7000,
+      "rooms": 4.0,
+      "floor": 7,
+      "property_type": "דירה",
+      "source": "Ad.co.il",
+      "url": "https://www.ad.co.il/ad/16287632",
+      "summary": "רמלה ברמלה.",
+      "is_realtor": false,
+      "is_favorite": false,
+      "is_unit": false,
+      "is_garden": false,
+      "search_blob": "רמלה רמלה · יעקב דורי · 4.0 חדרים · דירה · קומה 7 דירה",
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 202,
@@ -1880,7 +2020,7 @@
       "is_unit": false,
       "is_garden": false,
       "search_blob": "לוד לוד · יערות הכרמל · 5.0 חדרים ",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 199,
@@ -1900,7 +2040,7 @@
       "is_unit": false,
       "is_garden": false,
       "search_blob": "לוד לוד · רותם 15 · 5.0 חדרים · דירה · קומה 2 דירה",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 196,
@@ -1920,7 +2060,7 @@
       "is_unit": false,
       "is_garden": false,
       "search_blob": "לוד לוד · יער ביריה 6 · 5.0 חדרים דירה",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 190,
@@ -1940,7 +2080,7 @@
       "is_unit": false,
       "is_garden": false,
       "search_blob": "רמלה רמלה · יעקב דורי · 5.0 חדרים · דירה · קומה 13 דירה",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 169,
@@ -1960,7 +2100,7 @@
       "is_unit": false,
       "is_garden": false,
       "search_blob": "רמלה רמלה · משה לוי · 5.0 חדרים · דירה · קומה 11 דירה",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 166,
@@ -1980,7 +2120,7 @@
       "is_unit": false,
       "is_garden": false,
       "search_blob": "לוד לוד · יער ביריה · 5.0 חדרים · דירה · קומה 8 דירה",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 162,
@@ -2000,7 +2140,7 @@
       "is_unit": false,
       "is_garden": false,
       "search_blob": "רמלה רמלה · יעקב דורי · 5.0 חדרים · דירה · קומה 4 דירה",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 187,
@@ -2020,7 +2160,7 @@
       "is_unit": false,
       "is_garden": false,
       "search_blob": "לוד לוד · צמרות · 5.0 חדרים דירה",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 191,
@@ -2040,7 +2180,7 @@
       "is_unit": false,
       "is_garden": false,
       "search_blob": "רמלה רמלה · חיים לסקוב · 5.0 חדרים · דירה · קומה 13 דירה",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 160,
@@ -2060,7 +2200,7 @@
       "is_unit": false,
       "is_garden": true,
       "search_blob": "דירת גן · לוד לוד · לוד · 4.0 חדרים · דירת גן · קומת קרקע דירת גן",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 192,
@@ -2080,7 +2220,7 @@
       "is_unit": false,
       "is_garden": false,
       "search_blob": "רמלה רמלה · רפאל איתן 30 · 6.0 חדרים · דירה · קומה 4 דירה",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 203,
@@ -2100,7 +2240,7 @@
       "is_unit": false,
       "is_garden": false,
       "search_blob": "לוד לוד · יער אודם · 5.0 חדרים ",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 195,
@@ -2120,7 +2260,7 @@
       "is_unit": false,
       "is_garden": true,
       "search_blob": "לוד לוד · שדרות הרב עובדיה יוסף · 4.0 חדרים דירת גן",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 206,
@@ -2140,7 +2280,7 @@
       "is_unit": false,
       "is_garden": false,
       "search_blob": "רמלה רמלה · חיים לסקוב 7 · 5.0 חדרים · דירה · קומה 11 דירה",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 193,
@@ -2160,7 +2300,7 @@
       "is_unit": false,
       "is_garden": true,
       "search_blob": "דירת גן · רמלה רמלה · רמלה · 5.0 חדרים · דירת גן · קומת קרקע דירת גן",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 178,
@@ -2180,7 +2320,7 @@
       "is_unit": false,
       "is_garden": false,
       "search_blob": "לוד לוד · שדרות הרב עובדיה יוסף · 7.0 חדרים דירה",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 208,
@@ -2200,7 +2340,7 @@
       "is_unit": false,
       "is_garden": false,
       "search_blob": "לוד לוד · אברהם אבינו · 6.0 חדרים · דירה · קומה 2 דירה",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 183,
@@ -2220,7 +2360,7 @@
       "is_unit": false,
       "is_garden": false,
       "search_blob": "רמלה רמלה · שושנה דמארי 3 · 5.0 חדרים · דירה · קומה 9 דירה",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 161,
@@ -2240,7 +2380,7 @@
       "is_unit": false,
       "is_garden": true,
       "search_blob": "דירת גן · לוד לוד · יצחק אבינו · 7.0 חדרים · דירת גן · קומת קרקע דירת גן",
-      "updated_at": "2026-12-07 10:28:09"
+      "updated_at": "2026-12-08 00:00:52"
     },
     {
       "id": 139,
