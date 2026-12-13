@@ -1,13 +1,13 @@
 {
   "ok": true,
-  "finished_at": "2026-12-12T11:22:45.768976+00:00",
+  "finished_at": "2026-12-13T03:10:16.575356+00:00",
   "mode": "live",
-  "elapsed_sec": 64.7,
+  "elapsed_sec": 69.3,
   "found": 124,
-  "inserted": 1,
+  "inserted": 0,
   "new_matches": 0,
-  "new_other": 1,
-  "alerts_sent": 1,
+  "new_other": 0,
+  "alerts_sent": 0,
   "matching_filters": 34,
   "sources": {
     "רמלה": 42,
