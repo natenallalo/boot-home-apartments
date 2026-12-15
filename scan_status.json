@@ -1,29 +1,30 @@
 {
   "ok": true,
-  "finished_at": "2026-12-14T08:09:59.115231+00:00",
+  "finished_at": "2026-12-15T05:32:28.047896+00:00",
   "mode": "live",
-  "elapsed_sec": 69.9,
-  "found": 126,
-  "inserted": 3,
-  "new_matches": 1,
+  "elapsed_sec": 137.8,
+  "found": 128,
+  "inserted": 2,
+  "new_matches": 0,
   "new_other": 2,
-  "alerts_sent": 3,
+  "alerts_sent": 2,
   "matching_filters": 35,
   "sources": {
-    "רמלה": 44,
+    "רמלה": 45,
     "רמלה-Homeless": 3,
-    "רמלה-Ad": 41,
-    "לוד": 82,
+    "רמלה-Ad": 42,
+    "לוד": 83,
     "לוד-Homeless": 2,
-    "לוד-Ad": 80,
+    "לוד-Ad": 81,
     "enriched_details": 60,
     "Facebook Marketplace": 0
   },
   "notes": [
     "מיקוד אזור: רמלה + לוד",
-    "שגיאת Apify Marketplace: ForbiddenError",
-    "Apify חסם זמנית (מכסה/קצב). נסה שוב בעוד כמה דקות.",
-    "פייסבוק: 1 סבבים · 0 גולמי · 0 באזור",
+    "שגיאת Apify Marketplace: ApifyApiError",
+    "שגיאת Apify Marketplace: ApifyApiError",
+    "שגיאת Apify Marketplace: ApifyApiError",
+    "פייסבוק: 3 סבבים · 0 גולמי · 0 באזור",
     "Marketplace לא החזיר מודעות באזור רמלה/לוד",
     "פייסבוק Marketplace לא החזיר מודעות באזור — נסו סריקה ידנית שוב"
   ],
@@ -31,5 +32,5 @@
     "רמלה",
     "לוד"
   ],
-  "db_total": 262
+  "db_total": 264
 }
