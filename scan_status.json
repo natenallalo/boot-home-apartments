@@ -1,13 +1,13 @@
 {
   "ok": true,
-  "finished_at": "2026-12-16T01:34:00.086855+00:00",
+  "finished_at": "2026-12-16T12:52:32.378021+00:00",
   "mode": "live",
-  "elapsed_sec": 274.7,
-  "found": 159,
-  "inserted": 25,
-  "new_matches": 9,
-  "new_other": 16,
-  "alerts_sent": 21,
+  "elapsed_sec": 100.6,
+  "found": 129,
+  "inserted": 0,
+  "new_matches": 0,
+  "new_other": 0,
+  "alerts_sent": 0,
   "matching_filters": 46,
   "sources": {
     "רמלה": 46,
@@ -17,13 +17,15 @@
     "לוד-Homeless": 2,
     "לוד-Ad": 81,
     "enriched_details": 60,
-    "Facebook Marketplace": 30
+    "Facebook Marketplace": 0
   },
   "notes": [
     "מיקוד אזור: רמלה + לוד",
     "שגיאת Apify Marketplace: ForbiddenError",
     "Apify חסם זמנית (מכסה/קצב). נסה שוב בעוד כמה דקות.",
-    "פייסבוק: 3 סבבים · 479 גולמי · 30 באזור"
+    "פייסבוק: 1 סבבים · 0 גולמי · 0 באזור",
+    "Marketplace לא החזיר מודעות באזור רמלה/לוד",
+    "פייסבוק Marketplace לא החזיר מודעות באזור — נסו סריקה ידנית שוב"
   ],
   "cities": [
     "רמלה",
