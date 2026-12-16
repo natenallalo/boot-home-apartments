@@ -1,13 +1,13 @@
 {
   "ok": true,
-  "finished_at": "2026-12-16T12:52:32.378021+00:00",
+  "finished_at": "2026-12-16T21:34:10.584289+00:00",
   "mode": "live",
-  "elapsed_sec": 100.6,
+  "elapsed_sec": 80.6,
   "found": 129,
-  "inserted": 0,
+  "inserted": 1,
   "new_matches": 0,
-  "new_other": 0,
-  "alerts_sent": 0,
+  "new_other": 1,
+  "alerts_sent": 1,
   "matching_filters": 46,
   "sources": {
     "רמלה": 46,
@@ -31,5 +31,5 @@
     "רמלה",
     "לוד"
   ],
-  "db_total": 289
+  "db_total": 290
 }
