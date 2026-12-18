@@ -1,18 +1,18 @@
 {
   "ok": true,
-  "finished_at": "2026-12-18T10:44:50.771498+00:00",
+  "finished_at": "2026-12-18T16:39:39.844138+00:00",
   "mode": "live",
-  "elapsed_sec": 67.0,
-  "found": 129,
-  "inserted": 0,
+  "elapsed_sec": 90.3,
+  "found": 131,
+  "inserted": 5,
   "new_matches": 0,
-  "new_other": 0,
-  "alerts_sent": 0,
+  "new_other": 5,
+  "alerts_sent": 5,
   "matching_filters": 46,
   "sources": {
-    "רמלה": 46,
+    "רמלה": 48,
     "רמלה-Homeless": 3,
-    "רמלה-Ad": 43,
+    "רמלה-Ad": 45,
     "לוד": 83,
     "לוד-Homeless": 2,
     "לוד-Ad": 81,
@@ -31,5 +31,5 @@
     "רמלה",
     "לוד"
   ],
-  "db_total": 290
+  "db_total": 295
 }
